@@ -1,0 +1,2402 @@
+[
+    {
+        "ActivityID": 1,
+        "CustomerID": 50,
+        "ActivityDate": "2014-02-27",
+        "ActivityType": "purchase",
+        "AmountSpent": 518.74,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 2,
+        "CustomerID": 95,
+        "ActivityDate": "2015-11-02",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 5
+    },
+    {
+        "ActivityID": 3,
+        "CustomerID": 27,
+        "ActivityDate": "2015-01-19",
+        "ActivityType": "purchase",
+        "AmountSpent": 135.13,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 4,
+        "CustomerID": 21,
+        "ActivityDate": "2009-09-25",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 5,
+        "CustomerID": 80,
+        "ActivityDate": "2013-01-30",
+        "ActivityType": "purchase",
+        "AmountSpent": 397.03,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 6,
+        "CustomerID": 82,
+        "ActivityDate": "2015-07-28",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 7,
+        "CustomerID": 3,
+        "ActivityDate": "2013-03-20",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 8,
+        "CustomerID": 16,
+        "ActivityDate": "2011-06-17",
+        "ActivityType": "purchase",
+        "AmountSpent": 218.29,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 9,
+        "CustomerID": 26,
+        "ActivityDate": "2009-08-19",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 10,
+        "CustomerID": 6,
+        "ActivityDate": "2015-03-26",
+        "ActivityType": "purchase",
+        "AmountSpent": 939.59,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 11,
+        "CustomerID": 64,
+        "ActivityDate": "2012-05-13",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 12,
+        "CustomerID": 42,
+        "ActivityDate": "2011-07-30",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 9
+    },
+    {
+        "ActivityID": 13,
+        "CustomerID": 12,
+        "ActivityDate": "2013-02-08",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 6
+    },
+    {
+        "ActivityID": 14,
+        "CustomerID": 15,
+        "ActivityDate": "2014-05-09",
+        "ActivityType": "purchase",
+        "AmountSpent": 51.22,
+        "TerritoryID": 5
+    },
+    {
+        "ActivityID": 15,
+        "CustomerID": 14,
+        "ActivityDate": "2008-01-11",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 16,
+        "CustomerID": 6,
+        "ActivityDate": "2013-05-22",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 17,
+        "CustomerID": 28,
+        "ActivityDate": "2013-10-07",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 4
+    },
+    {
+        "ActivityID": 18,
+        "CustomerID": 74,
+        "ActivityDate": "2013-07-06",
+        "ActivityType": "purchase",
+        "AmountSpent": 960.14,
+        "TerritoryID": 6
+    },
+    {
+        "ActivityID": 19,
+        "CustomerID": 17,
+        "ActivityDate": "2009-01-13",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 20,
+        "CustomerID": 17,
+        "ActivityDate": "2014-07-20",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 5
+    },
+    {
+        "ActivityID": 21,
+        "CustomerID": 68,
+        "ActivityDate": "2009-01-08",
+        "ActivityType": "purchase",
+        "AmountSpent": 188.84,
+        "TerritoryID": 6
+    },
+    {
+        "ActivityID": 22,
+        "CustomerID": 92,
+        "ActivityDate": "2011-11-22",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 23,
+        "CustomerID": 30,
+        "ActivityDate": "2013-11-25",
+        "ActivityType": "purchase",
+        "AmountSpent": 992.46,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 24,
+        "CustomerID": 87,
+        "ActivityDate": "2011-04-05",
+        "ActivityType": "purchase",
+        "AmountSpent": 903.78,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 25,
+        "CustomerID": 57,
+        "ActivityDate": "2015-11-22",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 26,
+        "CustomerID": 75,
+        "ActivityDate": "2009-03-07",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 4
+    },
+    {
+        "ActivityID": 27,
+        "CustomerID": 68,
+        "ActivityDate": "2013-09-26",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 28,
+        "CustomerID": 14,
+        "ActivityDate": "2013-06-05",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 9
+    },
+    {
+        "ActivityID": 29,
+        "CustomerID": 74,
+        "ActivityDate": "2008-01-26",
+        "ActivityType": "purchase",
+        "AmountSpent": 428.19,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 30,
+        "CustomerID": 3,
+        "ActivityDate": "2009-05-11",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 31,
+        "CustomerID": 72,
+        "ActivityDate": "2013-04-16",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 32,
+        "CustomerID": 67,
+        "ActivityDate": "2014-06-04",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 33,
+        "CustomerID": 90,
+        "ActivityDate": "2010-05-05",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 34,
+        "CustomerID": 62,
+        "ActivityDate": "2014-07-29",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 35,
+        "CustomerID": 2,
+        "ActivityDate": "2015-04-28",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 5
+    },
+    {
+        "ActivityID": 36,
+        "CustomerID": 26,
+        "ActivityDate": "2008-01-23",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 37,
+        "CustomerID": 98,
+        "ActivityDate": "2012-05-19",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 5
+    },
+    {
+        "ActivityID": 38,
+        "CustomerID": 13,
+        "ActivityDate": "2013-04-02",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 5
+    },
+    {
+        "ActivityID": 39,
+        "CustomerID": 76,
+        "ActivityDate": "2008-09-19",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 9
+    },
+    {
+        "ActivityID": 40,
+        "CustomerID": 92,
+        "ActivityDate": "2015-11-27",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 41,
+        "CustomerID": 53,
+        "ActivityDate": "2015-10-13",
+        "ActivityType": "purchase",
+        "AmountSpent": 505.72,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 42,
+        "CustomerID": 5,
+        "ActivityDate": "2013-05-06",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 5
+    },
+    {
+        "ActivityID": 43,
+        "CustomerID": 78,
+        "ActivityDate": "2015-04-25",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 44,
+        "CustomerID": 77,
+        "ActivityDate": "2012-01-04",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 45,
+        "CustomerID": 68,
+        "ActivityDate": "2011-09-21",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 46,
+        "CustomerID": 55,
+        "ActivityDate": "2010-03-10",
+        "ActivityType": "purchase",
+        "AmountSpent": 487.13,
+        "TerritoryID": 9
+    },
+    {
+        "ActivityID": 47,
+        "CustomerID": 87,
+        "ActivityDate": "2015-07-20",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 5
+    },
+    {
+        "ActivityID": 48,
+        "CustomerID": 25,
+        "ActivityDate": "2009-06-22",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 9
+    },
+    {
+        "ActivityID": 49,
+        "CustomerID": 45,
+        "ActivityDate": "2012-05-04",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 50,
+        "CustomerID": 68,
+        "ActivityDate": "2011-05-20",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 5
+    },
+    {
+        "ActivityID": 51,
+        "CustomerID": 66,
+        "ActivityDate": "2010-03-07",
+        "ActivityType": "purchase",
+        "AmountSpent": 873.87,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 52,
+        "CustomerID": 65,
+        "ActivityDate": "2015-10-07",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 53,
+        "CustomerID": 41,
+        "ActivityDate": "2015-03-25",
+        "ActivityType": "purchase",
+        "AmountSpent": 772.75,
+        "TerritoryID": 4
+    },
+    {
+        "ActivityID": 54,
+        "CustomerID": 24,
+        "ActivityDate": "2008-08-29",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 55,
+        "CustomerID": 73,
+        "ActivityDate": "2014-08-19",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 56,
+        "CustomerID": 39,
+        "ActivityDate": "2008-04-10",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 57,
+        "CustomerID": 65,
+        "ActivityDate": "2010-07-27",
+        "ActivityType": "purchase",
+        "AmountSpent": 585.24,
+        "TerritoryID": 5
+    },
+    {
+        "ActivityID": 58,
+        "CustomerID": 42,
+        "ActivityDate": "2014-07-22",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 59,
+        "CustomerID": 53,
+        "ActivityDate": "2015-09-07",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 60,
+        "CustomerID": 1,
+        "ActivityDate": "2015-05-19",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 61,
+        "CustomerID": 50,
+        "ActivityDate": "2014-01-07",
+        "ActivityType": "purchase",
+        "AmountSpent": 593.71,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 62,
+        "CustomerID": 60,
+        "ActivityDate": "2009-03-03",
+        "ActivityType": "purchase",
+        "AmountSpent": 248.92,
+        "TerritoryID": 9
+    },
+    {
+        "ActivityID": 63,
+        "CustomerID": 97,
+        "ActivityDate": "2009-02-06",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 64,
+        "CustomerID": 12,
+        "ActivityDate": "2011-07-13",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 65,
+        "CustomerID": 25,
+        "ActivityDate": "2011-07-28",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 66,
+        "CustomerID": 99,
+        "ActivityDate": "2013-10-12",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 67,
+        "CustomerID": 74,
+        "ActivityDate": "2009-10-13",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 68,
+        "CustomerID": 68,
+        "ActivityDate": "2013-06-03",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 4
+    },
+    {
+        "ActivityID": 69,
+        "CustomerID": 44,
+        "ActivityDate": "2013-07-15",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 70,
+        "CustomerID": 71,
+        "ActivityDate": "2010-04-21",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 6
+    },
+    {
+        "ActivityID": 71,
+        "CustomerID": 53,
+        "ActivityDate": "2008-04-14",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 6
+    },
+    {
+        "ActivityID": 72,
+        "CustomerID": 71,
+        "ActivityDate": "2014-10-17",
+        "ActivityType": "purchase",
+        "AmountSpent": 858.85,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 73,
+        "CustomerID": 50,
+        "ActivityDate": "2012-09-22",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 74,
+        "CustomerID": 74,
+        "ActivityDate": "2009-07-14",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 75,
+        "CustomerID": 75,
+        "ActivityDate": "2015-08-08",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 9
+    },
+    {
+        "ActivityID": 76,
+        "CustomerID": 86,
+        "ActivityDate": "2014-12-01",
+        "ActivityType": "purchase",
+        "AmountSpent": 332.23,
+        "TerritoryID": 5
+    },
+    {
+        "ActivityID": 77,
+        "CustomerID": 37,
+        "ActivityDate": "2013-04-02",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 9
+    },
+    {
+        "ActivityID": 78,
+        "CustomerID": 79,
+        "ActivityDate": "2010-03-05",
+        "ActivityType": "purchase",
+        "AmountSpent": 962.44,
+        "TerritoryID": 9
+    },
+    {
+        "ActivityID": 79,
+        "CustomerID": 39,
+        "ActivityDate": "2014-12-20",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 80,
+        "CustomerID": 65,
+        "ActivityDate": "2010-11-15",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 81,
+        "CustomerID": 54,
+        "ActivityDate": "2012-10-09",
+        "ActivityType": "purchase",
+        "AmountSpent": 369.68,
+        "TerritoryID": 4
+    },
+    {
+        "ActivityID": 82,
+        "CustomerID": 43,
+        "ActivityDate": "2011-01-17",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 83,
+        "CustomerID": 30,
+        "ActivityDate": "2008-05-07",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 6
+    },
+    {
+        "ActivityID": 84,
+        "CustomerID": 68,
+        "ActivityDate": "2013-04-18",
+        "ActivityType": "purchase",
+        "AmountSpent": 63.85,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 85,
+        "CustomerID": 26,
+        "ActivityDate": "2013-01-08",
+        "ActivityType": "purchase",
+        "AmountSpent": 424.97,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 86,
+        "CustomerID": 4,
+        "ActivityDate": "2012-10-24",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 87,
+        "CustomerID": 28,
+        "ActivityDate": "2010-04-11",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 88,
+        "CustomerID": 34,
+        "ActivityDate": "2011-05-01",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 89,
+        "CustomerID": 76,
+        "ActivityDate": "2014-08-18",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 90,
+        "CustomerID": 45,
+        "ActivityDate": "2009-05-11",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 91,
+        "CustomerID": 23,
+        "ActivityDate": "2014-02-04",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 92,
+        "CustomerID": 14,
+        "ActivityDate": "2008-04-03",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 93,
+        "CustomerID": 61,
+        "ActivityDate": "2010-03-29",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 94,
+        "CustomerID": 13,
+        "ActivityDate": "2014-10-06",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 95,
+        "CustomerID": 86,
+        "ActivityDate": "2013-07-29",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 96,
+        "CustomerID": 57,
+        "ActivityDate": "2014-11-15",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 4
+    },
+    {
+        "ActivityID": 97,
+        "CustomerID": 81,
+        "ActivityDate": "2012-05-30",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 98,
+        "CustomerID": 46,
+        "ActivityDate": "2011-04-28",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 99,
+        "CustomerID": 72,
+        "ActivityDate": "2013-01-17",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 100,
+        "CustomerID": 1,
+        "ActivityDate": "2012-03-01",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 6
+    },
+    {
+        "ActivityID": 101,
+        "CustomerID": 8,
+        "ActivityDate": "2012-01-03",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 102,
+        "CustomerID": 67,
+        "ActivityDate": "2014-12-29",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 103,
+        "CustomerID": 60,
+        "ActivityDate": "2008-12-22",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 5
+    },
+    {
+        "ActivityID": 104,
+        "CustomerID": 47,
+        "ActivityDate": "2012-06-23",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 6
+    },
+    {
+        "ActivityID": 105,
+        "CustomerID": 59,
+        "ActivityDate": "2011-12-22",
+        "ActivityType": "purchase",
+        "AmountSpent": 107.42,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 106,
+        "CustomerID": 54,
+        "ActivityDate": "2008-07-20",
+        "ActivityType": "purchase",
+        "AmountSpent": 316.91,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 107,
+        "CustomerID": 8,
+        "ActivityDate": "2009-11-24",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 108,
+        "CustomerID": 62,
+        "ActivityDate": "2012-05-29",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 4
+    },
+    {
+        "ActivityID": 109,
+        "CustomerID": 90,
+        "ActivityDate": "2013-10-25",
+        "ActivityType": "purchase",
+        "AmountSpent": 790.33,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 110,
+        "CustomerID": 67,
+        "ActivityDate": "2013-03-31",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 111,
+        "CustomerID": 36,
+        "ActivityDate": "2013-03-06",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 5
+    },
+    {
+        "ActivityID": 112,
+        "CustomerID": 2,
+        "ActivityDate": "2015-06-04",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 113,
+        "CustomerID": 36,
+        "ActivityDate": "2012-02-15",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 114,
+        "CustomerID": 54,
+        "ActivityDate": "2012-12-08",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 115,
+        "CustomerID": 18,
+        "ActivityDate": "2015-02-14",
+        "ActivityType": "purchase",
+        "AmountSpent": 251.43,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 116,
+        "CustomerID": 86,
+        "ActivityDate": "2015-12-24",
+        "ActivityType": "purchase",
+        "AmountSpent": 80.71,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 117,
+        "CustomerID": 94,
+        "ActivityDate": "2008-06-01",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 5
+    },
+    {
+        "ActivityID": 118,
+        "CustomerID": 98,
+        "ActivityDate": "2008-05-29",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 119,
+        "CustomerID": 90,
+        "ActivityDate": "2009-07-01",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 120,
+        "CustomerID": 55,
+        "ActivityDate": "2013-05-10",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 5
+    },
+    {
+        "ActivityID": 121,
+        "CustomerID": 30,
+        "ActivityDate": "2008-05-18",
+        "ActivityType": "purchase",
+        "AmountSpent": 137.57,
+        "TerritoryID": 5
+    },
+    {
+        "ActivityID": 122,
+        "CustomerID": 43,
+        "ActivityDate": "2010-02-04",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 5
+    },
+    {
+        "ActivityID": 123,
+        "CustomerID": 60,
+        "ActivityDate": "2014-07-26",
+        "ActivityType": "purchase",
+        "AmountSpent": 10.55,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 124,
+        "CustomerID": 56,
+        "ActivityDate": "2013-05-29",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 4
+    },
+    {
+        "ActivityID": 125,
+        "CustomerID": 91,
+        "ActivityDate": "2015-12-08",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 4
+    },
+    {
+        "ActivityID": 126,
+        "CustomerID": 51,
+        "ActivityDate": "2015-07-31",
+        "ActivityType": "purchase",
+        "AmountSpent": 802.74,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 127,
+        "CustomerID": 22,
+        "ActivityDate": "2012-02-04",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 128,
+        "CustomerID": 74,
+        "ActivityDate": "2010-08-11",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 129,
+        "CustomerID": 24,
+        "ActivityDate": "2010-06-09",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 6
+    },
+    {
+        "ActivityID": 130,
+        "CustomerID": 43,
+        "ActivityDate": "2015-09-20",
+        "ActivityType": "purchase",
+        "AmountSpent": 398.14,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 131,
+        "CustomerID": 23,
+        "ActivityDate": "2008-12-17",
+        "ActivityType": "purchase",
+        "AmountSpent": 85.52,
+        "TerritoryID": 9
+    },
+    {
+        "ActivityID": 132,
+        "CustomerID": 65,
+        "ActivityDate": "2013-03-08",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 133,
+        "CustomerID": 57,
+        "ActivityDate": "2008-07-26",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 134,
+        "CustomerID": 77,
+        "ActivityDate": "2011-11-14",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 5
+    },
+    {
+        "ActivityID": 135,
+        "CustomerID": 92,
+        "ActivityDate": "2012-08-16",
+        "ActivityType": "purchase",
+        "AmountSpent": 140.39,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 136,
+        "CustomerID": 40,
+        "ActivityDate": "2013-01-16",
+        "ActivityType": "purchase",
+        "AmountSpent": 990.37,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 137,
+        "CustomerID": 38,
+        "ActivityDate": "2013-01-28",
+        "ActivityType": "purchase",
+        "AmountSpent": 123.95,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 138,
+        "CustomerID": 78,
+        "ActivityDate": "2010-04-19",
+        "ActivityType": "purchase",
+        "AmountSpent": 119.34,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 139,
+        "CustomerID": 94,
+        "ActivityDate": "2015-04-22",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 140,
+        "CustomerID": 3,
+        "ActivityDate": "2009-12-09",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 141,
+        "CustomerID": 37,
+        "ActivityDate": "2012-08-16",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 142,
+        "CustomerID": 80,
+        "ActivityDate": "2008-03-28",
+        "ActivityType": "purchase",
+        "AmountSpent": 471.33,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 143,
+        "CustomerID": 45,
+        "ActivityDate": "2015-06-21",
+        "ActivityType": "purchase",
+        "AmountSpent": 687.43,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 144,
+        "CustomerID": 40,
+        "ActivityDate": "2015-04-10",
+        "ActivityType": "purchase",
+        "AmountSpent": 328.1,
+        "TerritoryID": 4
+    },
+    {
+        "ActivityID": 145,
+        "CustomerID": 31,
+        "ActivityDate": "2013-12-28",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 146,
+        "CustomerID": 39,
+        "ActivityDate": "2009-05-11",
+        "ActivityType": "purchase",
+        "AmountSpent": 835.14,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 147,
+        "CustomerID": 24,
+        "ActivityDate": "2008-01-01",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 6
+    },
+    {
+        "ActivityID": 148,
+        "CustomerID": 26,
+        "ActivityDate": "2009-03-22",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 149,
+        "CustomerID": 100,
+        "ActivityDate": "2008-02-03",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 6
+    },
+    {
+        "ActivityID": 150,
+        "CustomerID": 95,
+        "ActivityDate": "2014-09-28",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 9
+    },
+    {
+        "ActivityID": 151,
+        "CustomerID": 45,
+        "ActivityDate": "2009-01-24",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 152,
+        "CustomerID": 97,
+        "ActivityDate": "2012-01-11",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 153,
+        "CustomerID": 52,
+        "ActivityDate": "2011-04-15",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 154,
+        "CustomerID": 33,
+        "ActivityDate": "2013-04-30",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 155,
+        "CustomerID": 63,
+        "ActivityDate": "2013-01-23",
+        "ActivityType": "purchase",
+        "AmountSpent": 578.94,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 156,
+        "CustomerID": 93,
+        "ActivityDate": "2010-03-28",
+        "ActivityType": "purchase",
+        "AmountSpent": 557.94,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 157,
+        "CustomerID": 85,
+        "ActivityDate": "2009-01-14",
+        "ActivityType": "purchase",
+        "AmountSpent": 966.44,
+        "TerritoryID": 9
+    },
+    {
+        "ActivityID": 158,
+        "CustomerID": 64,
+        "ActivityDate": "2012-08-30",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 159,
+        "CustomerID": 38,
+        "ActivityDate": "2011-09-09",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 160,
+        "CustomerID": 74,
+        "ActivityDate": "2010-09-21",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 161,
+        "CustomerID": 40,
+        "ActivityDate": "2014-02-17",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 162,
+        "CustomerID": 39,
+        "ActivityDate": "2012-06-25",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 163,
+        "CustomerID": 61,
+        "ActivityDate": "2010-12-22",
+        "ActivityType": "purchase",
+        "AmountSpent": 77.55,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 164,
+        "CustomerID": 68,
+        "ActivityDate": "2013-03-02",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 165,
+        "CustomerID": 59,
+        "ActivityDate": "2015-07-05",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 5
+    },
+    {
+        "ActivityID": 166,
+        "CustomerID": 65,
+        "ActivityDate": "2014-09-02",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 9
+    },
+    {
+        "ActivityID": 167,
+        "CustomerID": 40,
+        "ActivityDate": "2011-06-28",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 168,
+        "CustomerID": 57,
+        "ActivityDate": "2011-04-28",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 169,
+        "CustomerID": 17,
+        "ActivityDate": "2011-05-08",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 170,
+        "CustomerID": 34,
+        "ActivityDate": "2011-03-23",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 4
+    },
+    {
+        "ActivityID": 171,
+        "CustomerID": 95,
+        "ActivityDate": "2008-03-03",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 9
+    },
+    {
+        "ActivityID": 172,
+        "CustomerID": 2,
+        "ActivityDate": "2014-11-19",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 173,
+        "CustomerID": 52,
+        "ActivityDate": "2014-03-30",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 4
+    },
+    {
+        "ActivityID": 174,
+        "CustomerID": 12,
+        "ActivityDate": "2013-11-06",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 9
+    },
+    {
+        "ActivityID": 175,
+        "CustomerID": 54,
+        "ActivityDate": "2009-04-22",
+        "ActivityType": "purchase",
+        "AmountSpent": 456.6,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 176,
+        "CustomerID": 58,
+        "ActivityDate": "2009-03-09",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 177,
+        "CustomerID": 60,
+        "ActivityDate": "2013-01-05",
+        "ActivityType": "purchase",
+        "AmountSpent": 469.17,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 178,
+        "CustomerID": 67,
+        "ActivityDate": "2008-06-12",
+        "ActivityType": "purchase",
+        "AmountSpent": 997.73,
+        "TerritoryID": 9
+    },
+    {
+        "ActivityID": 179,
+        "CustomerID": 40,
+        "ActivityDate": "2011-05-22",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 6
+    },
+    {
+        "ActivityID": 180,
+        "CustomerID": 77,
+        "ActivityDate": "2013-11-12",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 181,
+        "CustomerID": 97,
+        "ActivityDate": "2008-12-14",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 182,
+        "CustomerID": 5,
+        "ActivityDate": "2008-12-09",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 183,
+        "CustomerID": 98,
+        "ActivityDate": "2012-12-07",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 6
+    },
+    {
+        "ActivityID": 184,
+        "CustomerID": 9,
+        "ActivityDate": "2012-12-25",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 185,
+        "CustomerID": 4,
+        "ActivityDate": "2012-01-23",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 186,
+        "CustomerID": 36,
+        "ActivityDate": "2011-07-12",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 187,
+        "CustomerID": 59,
+        "ActivityDate": "2011-08-03",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 188,
+        "CustomerID": 70,
+        "ActivityDate": "2010-06-13",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 189,
+        "CustomerID": 28,
+        "ActivityDate": "2015-11-15",
+        "ActivityType": "purchase",
+        "AmountSpent": 580.22,
+        "TerritoryID": 5
+    },
+    {
+        "ActivityID": 190,
+        "CustomerID": 66,
+        "ActivityDate": "2014-08-31",
+        "ActivityType": "purchase",
+        "AmountSpent": 75.16,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 191,
+        "CustomerID": 98,
+        "ActivityDate": "2012-07-11",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 192,
+        "CustomerID": 37,
+        "ActivityDate": "2009-11-02",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 193,
+        "CustomerID": 41,
+        "ActivityDate": "2012-04-12",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 194,
+        "CustomerID": 66,
+        "ActivityDate": "2015-10-25",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 195,
+        "CustomerID": 50,
+        "ActivityDate": "2014-06-16",
+        "ActivityType": "purchase",
+        "AmountSpent": 159.89,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 196,
+        "CustomerID": 71,
+        "ActivityDate": "2009-01-06",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 4
+    },
+    {
+        "ActivityID": 197,
+        "CustomerID": 33,
+        "ActivityDate": "2009-12-11",
+        "ActivityType": "purchase",
+        "AmountSpent": 41.47,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 198,
+        "CustomerID": 88,
+        "ActivityDate": "2013-08-10",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 199,
+        "CustomerID": 70,
+        "ActivityDate": "2009-10-03",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 200,
+        "CustomerID": 61,
+        "ActivityDate": "2014-10-20",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 201,
+        "CustomerID": 68,
+        "ActivityDate": "2013-02-04",
+        "ActivityType": "purchase",
+        "AmountSpent": 512.99,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 202,
+        "CustomerID": 91,
+        "ActivityDate": "2013-09-20",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 203,
+        "CustomerID": 10,
+        "ActivityDate": "2011-03-09",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 204,
+        "CustomerID": 67,
+        "ActivityDate": "2010-02-02",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 205,
+        "CustomerID": 37,
+        "ActivityDate": "2014-07-28",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 206,
+        "CustomerID": 9,
+        "ActivityDate": "2013-01-02",
+        "ActivityType": "purchase",
+        "AmountSpent": 637.29,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 207,
+        "CustomerID": 36,
+        "ActivityDate": "2015-06-24",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 208,
+        "CustomerID": 52,
+        "ActivityDate": "2013-07-26",
+        "ActivityType": "purchase",
+        "AmountSpent": 561.47,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 209,
+        "CustomerID": 18,
+        "ActivityDate": "2013-01-17",
+        "ActivityType": "purchase",
+        "AmountSpent": 808.36,
+        "TerritoryID": 5
+    },
+    {
+        "ActivityID": 210,
+        "CustomerID": 92,
+        "ActivityDate": "2015-08-04",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 211,
+        "CustomerID": 60,
+        "ActivityDate": "2009-12-26",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 212,
+        "CustomerID": 93,
+        "ActivityDate": "2011-02-19",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 213,
+        "CustomerID": 13,
+        "ActivityDate": "2015-08-27",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 214,
+        "CustomerID": 87,
+        "ActivityDate": "2008-03-30",
+        "ActivityType": "purchase",
+        "AmountSpent": 411.5,
+        "TerritoryID": 5
+    },
+    {
+        "ActivityID": 215,
+        "CustomerID": 27,
+        "ActivityDate": "2008-09-02",
+        "ActivityType": "purchase",
+        "AmountSpent": 439.34,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 216,
+        "CustomerID": 78,
+        "ActivityDate": "2015-05-17",
+        "ActivityType": "purchase",
+        "AmountSpent": 440.71,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 217,
+        "CustomerID": 29,
+        "ActivityDate": "2014-06-12",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 218,
+        "CustomerID": 90,
+        "ActivityDate": "2009-10-17",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 219,
+        "CustomerID": 1,
+        "ActivityDate": "2009-03-11",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 220,
+        "CustomerID": 83,
+        "ActivityDate": "2012-08-19",
+        "ActivityType": "purchase",
+        "AmountSpent": 185.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 221,
+        "CustomerID": 69,
+        "ActivityDate": "2012-03-02",
+        "ActivityType": "purchase",
+        "AmountSpent": 893.48,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 222,
+        "CustomerID": 35,
+        "ActivityDate": "2009-01-17",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 223,
+        "CustomerID": 16,
+        "ActivityDate": "2012-03-11",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 6
+    },
+    {
+        "ActivityID": 224,
+        "CustomerID": 95,
+        "ActivityDate": "2014-02-11",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 225,
+        "CustomerID": 20,
+        "ActivityDate": "2008-12-18",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 226,
+        "CustomerID": 95,
+        "ActivityDate": "2008-11-22",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 4
+    },
+    {
+        "ActivityID": 227,
+        "CustomerID": 50,
+        "ActivityDate": "2012-10-26",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 4
+    },
+    {
+        "ActivityID": 228,
+        "CustomerID": 42,
+        "ActivityDate": "2010-01-03",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 6
+    },
+    {
+        "ActivityID": 229,
+        "CustomerID": 57,
+        "ActivityDate": "2014-09-28",
+        "ActivityType": "purchase",
+        "AmountSpent": 789.96,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 230,
+        "CustomerID": 14,
+        "ActivityDate": "2008-08-04",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 4
+    },
+    {
+        "ActivityID": 231,
+        "CustomerID": 30,
+        "ActivityDate": "2013-08-19",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 232,
+        "CustomerID": 97,
+        "ActivityDate": "2009-11-12",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 233,
+        "CustomerID": 82,
+        "ActivityDate": "2009-10-25",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 234,
+        "CustomerID": 36,
+        "ActivityDate": "2010-03-18",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 5
+    },
+    {
+        "ActivityID": 235,
+        "CustomerID": 18,
+        "ActivityDate": "2012-05-07",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 236,
+        "CustomerID": 29,
+        "ActivityDate": "2009-04-09",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 5
+    },
+    {
+        "ActivityID": 237,
+        "CustomerID": 83,
+        "ActivityDate": "2013-08-18",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 238,
+        "CustomerID": 90,
+        "ActivityDate": "2010-08-15",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 239,
+        "CustomerID": 91,
+        "ActivityDate": "2009-03-06",
+        "ActivityType": "purchase",
+        "AmountSpent": 5.95,
+        "TerritoryID": 9
+    },
+    {
+        "ActivityID": 240,
+        "CustomerID": 39,
+        "ActivityDate": "2012-02-06",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 9
+    },
+    {
+        "ActivityID": 241,
+        "CustomerID": 61,
+        "ActivityDate": "2008-08-18",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 242,
+        "CustomerID": 45,
+        "ActivityDate": "2014-12-31",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 243,
+        "CustomerID": 9,
+        "ActivityDate": "2014-01-14",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 244,
+        "CustomerID": 31,
+        "ActivityDate": "2011-06-08",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 245,
+        "CustomerID": 4,
+        "ActivityDate": "2014-09-18",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 9
+    },
+    {
+        "ActivityID": 246,
+        "CustomerID": 65,
+        "ActivityDate": "2011-12-02",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 4
+    },
+    {
+        "ActivityID": 247,
+        "CustomerID": 27,
+        "ActivityDate": "2014-04-20",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 248,
+        "CustomerID": 38,
+        "ActivityDate": "2009-12-20",
+        "ActivityType": "purchase",
+        "AmountSpent": 691.22,
+        "TerritoryID": 6
+    },
+    {
+        "ActivityID": 249,
+        "CustomerID": 15,
+        "ActivityDate": "2011-01-12",
+        "ActivityType": "purchase",
+        "AmountSpent": 9.93,
+        "TerritoryID": 6
+    },
+    {
+        "ActivityID": 250,
+        "CustomerID": 49,
+        "ActivityDate": "2015-11-04",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 9
+    },
+    {
+        "ActivityID": 251,
+        "CustomerID": 21,
+        "ActivityDate": "2009-10-12",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 252,
+        "CustomerID": 81,
+        "ActivityDate": "2015-08-25",
+        "ActivityType": "purchase",
+        "AmountSpent": 425.92,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 253,
+        "CustomerID": 61,
+        "ActivityDate": "2010-10-18",
+        "ActivityType": "purchase",
+        "AmountSpent": 602.45,
+        "TerritoryID": 5
+    },
+    {
+        "ActivityID": 254,
+        "CustomerID": 52,
+        "ActivityDate": "2012-10-04",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 255,
+        "CustomerID": 69,
+        "ActivityDate": "2010-06-25",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 256,
+        "CustomerID": 94,
+        "ActivityDate": "2011-12-13",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 9
+    },
+    {
+        "ActivityID": 257,
+        "CustomerID": 21,
+        "ActivityDate": "2011-11-19",
+        "ActivityType": "purchase",
+        "AmountSpent": 136.26,
+        "TerritoryID": 9
+    },
+    {
+        "ActivityID": 258,
+        "CustomerID": 96,
+        "ActivityDate": "2015-01-07",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 5
+    },
+    {
+        "ActivityID": 259,
+        "CustomerID": 71,
+        "ActivityDate": "2011-01-12",
+        "ActivityType": "purchase",
+        "AmountSpent": 520.28,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 260,
+        "CustomerID": 22,
+        "ActivityDate": "2011-04-05",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 261,
+        "CustomerID": 45,
+        "ActivityDate": "2009-11-21",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 9
+    },
+    {
+        "ActivityID": 262,
+        "CustomerID": 34,
+        "ActivityDate": "2011-05-17",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 263,
+        "CustomerID": 82,
+        "ActivityDate": "2011-01-15",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 264,
+        "CustomerID": 68,
+        "ActivityDate": "2012-04-04",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 6
+    },
+    {
+        "ActivityID": 265,
+        "CustomerID": 42,
+        "ActivityDate": "2014-06-10",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 266,
+        "CustomerID": 74,
+        "ActivityDate": "2014-08-20",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 267,
+        "CustomerID": 26,
+        "ActivityDate": "2014-02-14",
+        "ActivityType": "purchase",
+        "AmountSpent": 175.58,
+        "TerritoryID": 10
+    },
+    {
+        "ActivityID": 268,
+        "CustomerID": 3,
+        "ActivityDate": "2013-10-14",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 269,
+        "CustomerID": 5,
+        "ActivityDate": "2012-03-01",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 6
+    },
+    {
+        "ActivityID": 270,
+        "CustomerID": 47,
+        "ActivityDate": "2010-04-10",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 271,
+        "CustomerID": 18,
+        "ActivityDate": "2009-02-22",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 272,
+        "CustomerID": 54,
+        "ActivityDate": "2014-10-15",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 9
+    },
+    {
+        "ActivityID": 273,
+        "CustomerID": 1,
+        "ActivityDate": "2012-07-17",
+        "ActivityType": "purchase",
+        "AmountSpent": 114.09,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 274,
+        "CustomerID": 99,
+        "ActivityDate": "2010-09-11",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 9
+    },
+    {
+        "ActivityID": 275,
+        "CustomerID": 59,
+        "ActivityDate": "2011-09-08",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 276,
+        "CustomerID": 62,
+        "ActivityDate": "2009-11-22",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 4
+    },
+    {
+        "ActivityID": 277,
+        "CustomerID": 11,
+        "ActivityDate": "2014-06-10",
+        "ActivityType": "purchase",
+        "AmountSpent": 152.81,
+        "TerritoryID": 5
+    },
+    {
+        "ActivityID": 278,
+        "CustomerID": 15,
+        "ActivityDate": "2015-01-22",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 279,
+        "CustomerID": 1,
+        "ActivityDate": "2012-04-22",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 280,
+        "CustomerID": 39,
+        "ActivityDate": "2010-02-27",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 2
+    },
+    {
+        "ActivityID": 281,
+        "CustomerID": 34,
+        "ActivityDate": "2008-08-10",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 9
+    },
+    {
+        "ActivityID": 282,
+        "CustomerID": 45,
+        "ActivityDate": "2008-10-05",
+        "ActivityType": "purchase",
+        "AmountSpent": 62.17,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 283,
+        "CustomerID": 62,
+        "ActivityDate": "2009-03-27",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 284,
+        "CustomerID": 50,
+        "ActivityDate": "2014-11-28",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 4
+    },
+    {
+        "ActivityID": 285,
+        "CustomerID": 89,
+        "ActivityDate": "2013-10-24",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 7
+    },
+    {
+        "ActivityID": 286,
+        "CustomerID": 40,
+        "ActivityDate": "2012-03-09",
+        "ActivityType": "purchase",
+        "AmountSpent": 376.22,
+        "TerritoryID": 4
+    },
+    {
+        "ActivityID": 287,
+        "CustomerID": 6,
+        "ActivityDate": "2011-01-10",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 4
+    },
+    {
+        "ActivityID": 288,
+        "CustomerID": 40,
+        "ActivityDate": "2014-12-12",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 6
+    },
+    {
+        "ActivityID": 289,
+        "CustomerID": 52,
+        "ActivityDate": "2009-03-16",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 4
+    },
+    {
+        "ActivityID": 290,
+        "CustomerID": 14,
+        "ActivityDate": "2013-07-18",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 4
+    },
+    {
+        "ActivityID": 291,
+        "CustomerID": 71,
+        "ActivityDate": "2013-09-11",
+        "ActivityType": "purchase",
+        "AmountSpent": 92.97,
+        "TerritoryID": 9
+    },
+    {
+        "ActivityID": 292,
+        "CustomerID": 37,
+        "ActivityDate": "2012-10-20",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 293,
+        "CustomerID": 38,
+        "ActivityDate": "2015-11-24",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 294,
+        "CustomerID": 10,
+        "ActivityDate": "2014-12-29",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 4
+    },
+    {
+        "ActivityID": 295,
+        "CustomerID": 45,
+        "ActivityDate": "2014-04-17",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 1
+    },
+    {
+        "ActivityID": 296,
+        "CustomerID": 82,
+        "ActivityDate": "2010-06-06",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 8
+    },
+    {
+        "ActivityID": 297,
+        "CustomerID": 9,
+        "ActivityDate": "2010-03-10",
+        "ActivityType": "login",
+        "AmountSpent": 0.0,
+        "TerritoryID": 3
+    },
+    {
+        "ActivityID": 298,
+        "CustomerID": 97,
+        "ActivityDate": "2014-05-24",
+        "ActivityType": "review",
+        "AmountSpent": 0.0,
+        "TerritoryID": 9
+    },
+    {
+        "ActivityID": 299,
+        "CustomerID": 73,
+        "ActivityDate": "2009-03-25",
+        "ActivityType": "support",
+        "AmountSpent": 0.0,
+        "TerritoryID": 5
+    },
+    {
+        "ActivityID": 300,
+        "CustomerID": 66,
+        "ActivityDate": "2010-09-02",
+        "ActivityType": "purchase",
+        "AmountSpent": 420.97,
+        "TerritoryID": 2
+    }
+]
